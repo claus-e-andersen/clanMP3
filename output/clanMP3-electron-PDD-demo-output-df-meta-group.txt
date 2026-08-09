@@ -1,0 +1,3 @@
+"gid";"gid.txt";"alg";"note";"flist"
+"G003";"Roos (20 MeV)";"ic4";"None";"260806-13:34 260806-13:37 260806-13:40 260806-13:44 260806-13:47"
+"G012";"fDiamond (20 MeV)";"ssd.avg";"Min cable in beam";"260807-17:17"
